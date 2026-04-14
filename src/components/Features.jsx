@@ -24,11 +24,12 @@ const Features = () => {
   ];
 
   return (
+    // Background PUTIH
     <section id="fitur" className="py-20 bg-white">
-      <div className="max-w-400 mx-auto px-6 md:px-10 lg:px-12">
+      <div className="max-w-360 mx-auto px-8 md:px-16 lg:px-20">
         
         <div className="text-center md:text-left mb-12">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#0f172a] mb-4">Fitur SuryaTech</h2>
+          <h2 className="text-3xl md:text-3xl font-extrabold text-[#0f172a] mb-4">Fitur SuryaTech</h2>
           <p className="text-gray-500 text-base md:text-lg font-medium">Berbagai keunggulan untuk mempermudah pemantauan energi Anda.</p>
         </div>
         
@@ -44,5 +45,3 @@ const Features = () => {
 };
 
 export default Features;
-
-
